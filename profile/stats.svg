@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">ssy&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 28, Total Commits  (last year) : 8213, Total PRs: 688, Total Issues: 382, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 28, Total Commits  (last year) : 8218, Total PRs: 714, Total Issues: 386, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 76.49944068628534;
+        stroke-dashoffset: 76.49801480870926;
       }
     }
   
@@ -195,7 +195,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >688</text>
+      >714</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -210,7 +210,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >382</text>
+      >386</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
