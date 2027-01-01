@@ -1,6 +1,7 @@
 <h1 align="center">shim9610</h1>
 
 <p align="center">Building scientific tools, from data to interface.</p>
+<p align="center">Founder @ <a href="https://millentis.com">Millentis</a> · ex-KFE Postdoc · Ph.D. in Physics</p>
 
 <p align="center">
   <img src="https://hits.sh/github.com/shim9610.svg?style=flat-square&amp;label=Profile%20views&amp;color=6667ab" alt="Profile views" />
@@ -32,6 +33,8 @@
 <p align="center">
   <a href="https://sungyongshim.ssy9610.chatgpt.site"><img src="https://img.shields.io/badge/Website-Sungyong%20Shim-6667ab?style=flat-square" alt="Sungyong Shim's homepage" /></a>
   <a href="https://figgyplot.com"><img src="https://img.shields.io/badge/Studio-figgyplot.com-6667ab?style=flat-square" alt="figgy online studio" /></a>
+  <a href="https://millentis.com"><img src="https://img.shields.io/badge/Millentis-millentis.com-1f2937?style=flat-square" alt="Millentis website" /></a>
+  <a href="https://heuuu.tistory.com"><img src="https://img.shields.io/badge/Blog-heuuu.tistory.com-ff5a00?style=flat-square" alt="Coding Diary blog" /></a>
 </p>
 
 ---
